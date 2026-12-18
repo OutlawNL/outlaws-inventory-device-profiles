@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "catalog_version": 19,
-  "generated": "2026-11-10",
+  "generated": "2026-12-18",
   "repository": "OutlawNL/outlaws-inventory-device-profiles",
   "profiles": [
     {
@@ -3738,7 +3738,7 @@
     {
       "schema_version": 1,
       "id": "sennheiser-momentum-4-wireless",
-      "profile_version": 4,
+      "profile_version": 5,
       "origin": "official",
       "status": "verified",
       "updated": "2026-10-01",
@@ -3754,7 +3754,7 @@
       },
       "profile_path": "profiles/sennheiser/momentum-4-wireless.yaml",
       "profile_url": "https://raw.githubusercontent.com/OutlawNL/outlaws-inventory-device-profiles/main/catalog/profiles/sennheiser-momentum-4-wireless.json",
-      "sha256": "07629a00eba4aa1e1a65815ada11472593a2efb71869d4fc3d69f6acb02b337c"
+      "sha256": "7087a747b03ecfd66c82072c5654bdcfe683bd5f1e57df4f5e94fa9f22fc60f0"
     }
   ]
 }
