@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": 20,
+  "catalog_version": 21,
   "generated": "2026-12-18",
   "files": {
     "catalog/profiles/apsystems-ecu-r-216000088925.json": "a83220efd1278afccf1a3ddfb58c454f33e821b6df3c50431b7814476dddeee9",
@@ -191,10 +191,11 @@
     "catalog/profiles/fujifilm-xq1.json": "c659f03475e56ac8ce89999b9f86b46e662f83a55aadcea86f75c8ff1efc2373",
     "catalog/profiles/fujifilm-xq2.json": "a1f9ba6a8f523d3e16240c8356f462bf5502fba8e4e24c2161c27fcb131cae3b",
     "catalog/profiles/hiby-r1.json": "283cf68f386f30ff5fa90b5eb4912345ad4b9e2b3c107636569ca9ec49352722",
+    "catalog/profiles/hjc-smart-21b.json": "1a3a87e0c87a74da727cfef9137b5cb5b53acf4b689d0ddfa6a9b103942d41c1",
     "catalog/profiles/m-vave-fm-1.json": "05468e132a9f727a6bb98776292ef3993015f8fedba05d31087d9cf128029733",
     "catalog/profiles/myenergi-zappi-v2-1.json": "aeaad8a1cab5a801c3390ae690e8fdbb148468161083730420cbe704ee803fbe",
     "catalog/profiles/sennheiser-momentum-4-wireless.json": "b34a4a5371fd44bdbbc9a05cf121bf1da43b1ebd6eb3e6f2b9101ee560b775d4",
-    "catalog/index.json": "1a73577d92eadbabd4c4046637d640c43683c4e108367d4fc02700c15af03be7"
+    "catalog/index.json": "67b9ad7a68308bde60d86d2ffacc30de026b533eac0030ed7cf8857b59be287a"
   },
   "signature": null,
   "signature_status": "not-signed-yet"

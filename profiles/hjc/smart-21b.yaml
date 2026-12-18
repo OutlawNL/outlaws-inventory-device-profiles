@@ -1,0 +1,23 @@
+schema_version: 1
+id: hjc-smart-21b
+profile_version: 1
+origin: official
+status: verified
+updated: '2026-12-18'
+device:
+  vendor: HJC
+  model: SMART HJC 21B
+  aliases:
+  - HJC Smart 21B
+  - SMART 21B
+  - 21B
+  category: Audio
+firmware:
+  strategy: text_version_line
+  source:
+    type: text
+    url: https://firmware.sena.com/senabluetoothmanager/Firmware
+  extraction:
+    text_version_line:
+      product_key: 21B
+      filename_prefix: SMART_HJC_21B

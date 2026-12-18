@@ -114,7 +114,8 @@
             "json_html_release",
             "json_html_release_table",
             "json_ld_software_release",
-            "json_version_list"
+            "json_version_list",
+            "text_version_line"
           ]
         },
         "source": {
@@ -128,7 +129,8 @@
             "type": {
               "enum": [
                 "html",
-                "json"
+                "json",
+                "text"
               ]
             },
             "url": {
@@ -197,6 +199,15 @@
           "type": "object",
           "additionalProperties": false,
           "properties": {
+            "text_version_line": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["product_key", "filename_prefix"],
+              "properties": {
+                "product_key": {"type": "string", "pattern": "^[A-Za-z0-9_]{1,80}$"},
+                "filename_prefix": {"type": "string", "pattern": "^[A-Za-z0-9_]{1,80}$"}
+              }
+            },
             "version": {
               "$ref": "#/$defs/labeledValue"
             },
