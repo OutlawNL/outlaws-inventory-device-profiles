@@ -113,7 +113,8 @@
             "html_release_table",
             "json_html_release",
             "json_html_release_table",
-            "json_ld_software_release"
+            "json_ld_software_release",
+            "json_version_list"
           ]
         },
         "source": {
