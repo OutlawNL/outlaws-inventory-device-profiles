@@ -1,10 +1,12 @@
-# Outlaw's Inventory Device Profiles — catalog v19
+# Outlaw's Inventory Device Profiles — catalog v22
 
 191 external profiles: 106 DJI consumer/hobbyist devices, 78 Fujifilm X-system products, Sennheiser MOMENTUM 4 Wireless, APsystems ECU-R, myenergi zappi V2.1, HiBy R1, M-VAVE FM-1 and two Behringer X-TOUCH controllers. See [coverage and exceptions](COVERAGE.md).
 
-Requires Outlaw's Inventory v0.18.32 or newer. Publish/synchronize this catalog after upgrading the app. Profiles download on demand only for matched devices.
+Kobo Clara BW profiles require Outlaw's Inventory v0.18.68 or newer; other profiles retain their existing minimum versions. Publish/synchronize this catalog after upgrading the app. Profiles download on demand only for matched devices.
 
-Build and validate with `python scripts/build_catalog.py --catalog-version 19` (PyYAML and jsonschema required). Runtime JSON and index are generated from YAML; do not edit generated profiles directly.
+Build and validate with `python scripts/build_catalog.py --catalog-version 22` (PyYAML and jsonschema required). Runtime JSON and index are generated from YAML; do not edit generated profiles directly.
+
+Catalog v22 adds a Kobo Clara BW N365 profile using the community Kobo API proxy and a strictly validated Kobo download URL. An unspecified Clara BW, P365 or N365B does not match this profile.
 
 The catalog is published at the existing repository root. Preserve `catalog/index.json`, `catalog/profiles/`, profiles, schemas and manifest. Firmware versions are fetched from the declared official source at check time.
 

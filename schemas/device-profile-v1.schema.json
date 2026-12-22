@@ -115,7 +115,8 @@
             "json_html_release_table",
             "json_ld_software_release",
             "json_version_list",
-            "text_version_line"
+            "text_version_line",
+            "json_download_url"
           ]
         },
         "source": {
@@ -202,10 +203,19 @@
             "text_version_line": {
               "type": "object",
               "additionalProperties": false,
-              "required": ["product_key", "filename_prefix"],
+              "required": [
+                "product_key",
+                "filename_prefix"
+              ],
               "properties": {
-                "product_key": {"type": "string", "pattern": "^[A-Za-z0-9_]{1,80}$"},
-                "filename_prefix": {"type": "string", "pattern": "^[A-Za-z0-9_]{1,80}$"}
+                "product_key": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z0-9_]{1,80}$"
+                },
+                "filename_prefix": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z0-9_]{1,80}$"
+                }
               }
             },
             "version": {
@@ -416,6 +426,25 @@
                   "type": "string",
                   "minLength": 1,
                   "maxLength": 120
+                }
+              }
+            },
+            "json_download_url": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "url_key",
+                "url_pattern"
+              ],
+              "properties": {
+                "url_key": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z][A-Za-z0-9_]{0,79}$"
+                },
+                "url_pattern": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 500
                 }
               }
             }

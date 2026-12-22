@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_version": 21,
-  "generated": "2026-12-18",
+  "catalog_version": 22,
+  "generated": "2026-12-22",
   "repository": "OutlawNL/outlaws-inventory-device-profiles",
   "profiles": [
     {
@@ -3713,6 +3713,27 @@
       "profile_path": "profiles/hjc/smart-21b.yaml",
       "profile_url": "https://raw.githubusercontent.com/OutlawNL/outlaws-inventory-device-profiles/main/catalog/profiles/hjc-smart-21b.json",
       "sha256": "1a3a87e0c87a74da727cfef9137b5cb5b53acf4b689d0ddfa6a9b103942d41c1"
+    },
+    {
+      "schema_version": 1,
+      "id": "kobo-clara-bw-n365",
+      "profile_version": 1,
+      "origin": "community",
+      "status": "verified",
+      "updated": "2026-12-22",
+      "device": {
+        "vendor": "Kobo",
+        "model": "Clara BW (N365)",
+        "aliases": [
+          "Clara BW N365",
+          "Kobo Clara BW N365",
+          "N365"
+        ],
+        "category": "Other"
+      },
+      "profile_path": "profiles/kobo/clara-bw-n365.yaml",
+      "profile_url": "https://raw.githubusercontent.com/OutlawNL/outlaws-inventory-device-profiles/main/catalog/profiles/kobo-clara-bw-n365.json",
+      "sha256": "8462a5797fde69d13b68a674ac8939a8a3f7c63b1c3a9967ce49f629e505ae3c"
     },
     {
       "schema_version": 1,

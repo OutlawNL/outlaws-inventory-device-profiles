@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_version": 21,
-  "generated": "2026-12-18",
+  "catalog_version": 22,
+  "generated": "2026-12-22",
   "files": {
     "catalog/profiles/apsystems-ecu-r-216000088925.json": "a83220efd1278afccf1a3ddfb58c454f33e821b6df3c50431b7814476dddeee9",
     "catalog/profiles/behringer-x-touch-one.json": "3bb57bbe6de9d8382db58dff8364e03ddb767c2cf3cf9ee941259255c758ee15",
@@ -192,10 +192,11 @@
     "catalog/profiles/fujifilm-xq2.json": "a1f9ba6a8f523d3e16240c8356f462bf5502fba8e4e24c2161c27fcb131cae3b",
     "catalog/profiles/hiby-r1.json": "283cf68f386f30ff5fa90b5eb4912345ad4b9e2b3c107636569ca9ec49352722",
     "catalog/profiles/hjc-smart-21b.json": "1a3a87e0c87a74da727cfef9137b5cb5b53acf4b689d0ddfa6a9b103942d41c1",
+    "catalog/profiles/kobo-clara-bw-n365.json": "8462a5797fde69d13b68a674ac8939a8a3f7c63b1c3a9967ce49f629e505ae3c",
     "catalog/profiles/m-vave-fm-1.json": "05468e132a9f727a6bb98776292ef3993015f8fedba05d31087d9cf128029733",
     "catalog/profiles/myenergi-zappi-v2-1.json": "aeaad8a1cab5a801c3390ae690e8fdbb148468161083730420cbe704ee803fbe",
     "catalog/profiles/sennheiser-momentum-4-wireless.json": "b34a4a5371fd44bdbbc9a05cf121bf1da43b1ebd6eb3e6f2b9101ee560b775d4",
-    "catalog/index.json": "67b9ad7a68308bde60d86d2ffacc30de026b533eac0030ed7cf8857b59be287a"
+    "catalog/index.json": "7effc54b2a43688349009b7939fb09491608dbaa0efcc21709e5d258ab89a56a"
   },
   "signature": null,
   "signature_status": "not-signed-yet"
