@@ -1,10 +1,12 @@
-# Outlaw's Inventory Device Profiles — catalog v23
+# Outlaw's Inventory Device Profiles — catalog v24
 
 191 external profiles: 106 DJI consumer/hobbyist devices, 78 Fujifilm X-system products, Sennheiser MOMENTUM 4 Wireless, APsystems ECU-R, myenergi zappi V2.1, HiBy R1, M-VAVE FM-1 and two Behringer X-TOUCH controllers. See [coverage and exceptions](COVERAGE.md).
 
 Kobo Clara BW profiles require Outlaw's Inventory v0.18.68 or newer; other profiles retain their existing minimum versions. Publish/synchronize this catalog after upgrading the app. Profiles download on demand only for matched devices.
 
-Build and validate with `python scripts/build_catalog.py --catalog-version 23` (PyYAML and jsonschema required). Runtime JSON and index are generated from YAML; do not edit generated profiles directly.
+Build and validate with `python scripts/build_catalog.py --catalog-version 24` (PyYAML and jsonschema required). Runtime JSON and index are generated from YAML; do not edit generated profiles directly.
+
+Catalog v24 corrects DJI version comparisons for Air 3, Flip, Mavic 2 Pro/Zoom and Phantom 4 Pro/Pro+ V2.0, and repairs release-note discovery for Goggles 2, Goggles Integra and Mic Mini 2S.
 
 Catalog v23 updates the DJI O4 Air Unit profile to compare the condensed and four-component firmware version formats published by DJI.
 

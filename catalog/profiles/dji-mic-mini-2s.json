@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "id": "dji-mic-mini-2s",
-  "profile_version": 1,
+  "profile_version": 2,
   "origin": "official",
   "status": "verified",
-  "updated": "2026-09-12",
+  "updated": "2026-12-22",
   "device": {
     "vendor": "DJI",
     "model": "Mic Mini 2S",
@@ -23,7 +23,7 @@
       "document_type": "pdf",
       "item_selector": "div[class^=\"style__document-item___\"], li.groups-download-item",
       "title_contains": [
-        "DJI Mic Mini 2S  - Release Notes v1.0"
+        "DJI Mic Mini 2S  - Release Notes"
       ],
       "url_contains": [
         "DJI_MIC_MINI_2S_RN"

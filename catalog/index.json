@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": 23,
+  "catalog_version": 24,
   "generated": "2026-12-22",
   "repository": "OutlawNL/outlaws-inventory-device-profiles",
   "profiles": [
@@ -107,10 +107,10 @@
     {
       "schema_version": 1,
       "id": "dji-air-3",
-      "profile_version": 1,
+      "profile_version": 2,
       "origin": "official",
       "status": "verified",
-      "updated": "2026-09-12",
+      "updated": "2026-12-22",
       "device": {
         "vendor": "DJI",
         "model": "Air 3",
@@ -121,7 +121,7 @@
       },
       "profile_path": "profiles/dji/air-3.yaml",
       "profile_url": "https://raw.githubusercontent.com/OutlawNL/outlaws-inventory-device-profiles/main/catalog/profiles/dji-air-3.json",
-      "sha256": "33d52cf7310592c538ca8700ece8e84c990d5dea070bf5d13cf95d08a9ba5f10"
+      "sha256": "5a05d25941e362713e6843c5ff40cfe4d5721346de7d2c6eef00f47365a13d85"
     },
     {
       "schema_version": 1,
@@ -202,10 +202,10 @@
     {
       "schema_version": 1,
       "id": "dji-flip",
-      "profile_version": 1,
+      "profile_version": 2,
       "origin": "official",
       "status": "verified",
-      "updated": "2026-09-12",
+      "updated": "2026-12-22",
       "device": {
         "vendor": "DJI",
         "model": "Flip",
@@ -216,7 +216,7 @@
       },
       "profile_path": "profiles/dji/flip.yaml",
       "profile_url": "https://raw.githubusercontent.com/OutlawNL/outlaws-inventory-device-profiles/main/catalog/profiles/dji-flip.json",
-      "sha256": "1610d03c4778ce0d631bb81bf0d77be30615a53ba1d95175ed5b121d8f58a7fd"
+      "sha256": "379e3c5250769aa359d05ccfa92f39fa79950333aad0cdbad487ff97a8c84f49"
     },
     {
       "schema_version": 1,
@@ -279,10 +279,10 @@
     {
       "schema_version": 1,
       "id": "dji-goggles-2",
-      "profile_version": 1,
+      "profile_version": 2,
       "origin": "official",
       "status": "verified",
-      "updated": "2026-09-12",
+      "updated": "2026-12-22",
       "device": {
         "vendor": "DJI",
         "model": "Goggles 2",
@@ -293,7 +293,7 @@
       },
       "profile_path": "profiles/dji/goggles-2.yaml",
       "profile_url": "https://raw.githubusercontent.com/OutlawNL/outlaws-inventory-device-profiles/main/catalog/profiles/dji-goggles-2.json",
-      "sha256": "8f08e1b700e8fad4e4f871fb3391e3a983be79db322dacfcc8c521ea62eca611"
+      "sha256": "80bbe487f4c46f56a058c560130436462ac96f55a50f903fa404675242bdff45"
     },
     {
       "schema_version": 1,
@@ -317,10 +317,10 @@
     {
       "schema_version": 1,
       "id": "dji-goggles-integra",
-      "profile_version": 1,
+      "profile_version": 2,
       "origin": "official",
       "status": "verified",
-      "updated": "2026-09-12",
+      "updated": "2026-12-22",
       "device": {
         "vendor": "DJI",
         "model": "Goggles Integra",
@@ -331,7 +331,7 @@
       },
       "profile_path": "profiles/dji/goggles-integra.yaml",
       "profile_url": "https://raw.githubusercontent.com/OutlawNL/outlaws-inventory-device-profiles/main/catalog/profiles/dji-goggles-integra.json",
-      "sha256": "ae4c55a5ec50605cce8cc92a572a8e10fece033830900154e2d85fd77a0f6514"
+      "sha256": "b3aa4170a801397baa5f08e20924a60fc9833b8319ad100c28e544c688100954"
     },
     {
       "schema_version": 1,
@@ -431,10 +431,10 @@
     {
       "schema_version": 1,
       "id": "dji-mavic-2-pro-zoom",
-      "profile_version": 1,
+      "profile_version": 2,
       "origin": "official",
       "status": "verified",
-      "updated": "2026-09-12",
+      "updated": "2026-12-22",
       "device": {
         "vendor": "DJI",
         "model": "Mavic 2 Pro/Zoom",
@@ -449,7 +449,7 @@
       },
       "profile_path": "profiles/dji/mavic-2-pro-zoom.yaml",
       "profile_url": "https://raw.githubusercontent.com/OutlawNL/outlaws-inventory-device-profiles/main/catalog/profiles/dji-mavic-2-pro-zoom.json",
-      "sha256": "ebcd9d9eefe860b3d79ba5b28fa67f8375119b7de3d87ed919e23a78f64b049f"
+      "sha256": "6f83173bee0d69088fdc18f7b8027fe0a0da9e53f48a1f6ed2adea48b6ddd41f"
     },
     {
       "schema_version": 1,
@@ -682,10 +682,10 @@
     {
       "schema_version": 1,
       "id": "dji-mic-mini-2s",
-      "profile_version": 1,
+      "profile_version": 2,
       "origin": "official",
       "status": "verified",
-      "updated": "2026-09-12",
+      "updated": "2026-12-22",
       "device": {
         "vendor": "DJI",
         "model": "Mic Mini 2S",
@@ -696,7 +696,7 @@
       },
       "profile_path": "profiles/dji/mic-mini-2s.yaml",
       "profile_url": "https://raw.githubusercontent.com/OutlawNL/outlaws-inventory-device-profiles/main/catalog/profiles/dji-mic-mini-2s.json",
-      "sha256": "fe0abd945bb2ad51236b164eab84cdf51924d041312bd0df314cbb9c325d6235"
+      "sha256": "8b285e91c346427acdf0d4f6e0de837888327b9c434be5d915b008a253e44205"
     },
     {
       "schema_version": 1,
@@ -1609,10 +1609,10 @@
     {
       "schema_version": 1,
       "id": "dji-phantom-4-pro-pro-v2-0",
-      "profile_version": 1,
+      "profile_version": 2,
       "origin": "official",
       "status": "verified",
-      "updated": "2026-09-12",
+      "updated": "2026-12-22",
       "device": {
         "vendor": "DJI",
         "model": "Phantom 4 Pro/Pro+ V2.0",
@@ -1627,7 +1627,7 @@
       },
       "profile_path": "profiles/dji/phantom-4-pro-pro-v2-0.yaml",
       "profile_url": "https://raw.githubusercontent.com/OutlawNL/outlaws-inventory-device-profiles/main/catalog/profiles/dji-phantom-4-pro-pro-v2-0.json",
-      "sha256": "6c9621730429683c505f21441ad28551cfcfb1b9f00c18a90cef855df378278d"
+      "sha256": "75fcc6cac1400a9bb1a1a8514591818f4b745d0e201bbe4d206e00f73b877111"
     },
     {
       "schema_version": 1,
