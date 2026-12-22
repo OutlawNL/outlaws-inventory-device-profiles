@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": 22,
+  "catalog_version": 23,
   "generated": "2026-12-22",
   "repository": "OutlawNL/outlaws-inventory-device-profiles",
   "profiles": [
@@ -986,10 +986,10 @@
     {
       "schema_version": 1,
       "id": "dji-o4-air-unit",
-      "profile_version": 2,
+      "profile_version": 3,
       "origin": "official",
       "status": "verified",
-      "updated": "2026-09-12",
+      "updated": "2026-12-22",
       "device": {
         "vendor": "DJI",
         "model": "O4 Air Unit",
@@ -1002,7 +1002,7 @@
       },
       "profile_path": "profiles/dji/o4-air-unit.yaml",
       "profile_url": "https://raw.githubusercontent.com/OutlawNL/outlaws-inventory-device-profiles/main/catalog/profiles/dji-o4-air-unit.json",
-      "sha256": "f585d976055d395338497920f6e3913bb496c31f896c0488aecfb9dcf85f9130"
+      "sha256": "b30f0510d97a8a83ae6d8ec8dfb125a4c4ff592b6901b07e51dc2cc535752f42"
     },
     {
       "schema_version": 1,

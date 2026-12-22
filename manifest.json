@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": 22,
+  "catalog_version": 23,
   "generated": "2026-12-22",
   "files": {
     "catalog/profiles/apsystems-ecu-r-216000088925.json": "a83220efd1278afccf1a3ddfb58c454f33e821b6df3c50431b7814476dddeee9",
@@ -54,7 +54,7 @@
     "catalog/profiles/dji-neo.json": "a378cd679437fffced70ad1078982ff4c6c01406b4a1e937f4bfb949e152d207",
     "catalog/profiles/dji-o3-air-unit.json": "efb4213c155a909ca11036b63e09f90a05e16f41be58f9df8273cb26205503fb",
     "catalog/profiles/dji-o4-air-unit-pro.json": "0ffcbc2e94441dc3e3dd4b9cd8417d5fae8b5733758c53f0f178bfcf15020b8e",
-    "catalog/profiles/dji-o4-air-unit.json": "f585d976055d395338497920f6e3913bb496c31f896c0488aecfb9dcf85f9130",
+    "catalog/profiles/dji-o4-air-unit.json": "b30f0510d97a8a83ae6d8ec8dfb125a4c4ff592b6901b07e51dc2cc535752f42",
     "catalog/profiles/dji-o4-wide-air-unit.json": "5df6e4b218b97a9389c5dbc1ff0a60c9291c2a371831e8d43222bd5414fc7a63",
     "catalog/profiles/dji-om-4.json": "c28bbecda892be9f90dc05491baf45c79b7a083df129eb39d734cfb3e8abcfbc",
     "catalog/profiles/dji-om-5.json": "ea89019cc664ed62646ca13fa3200f7c65c1bf372e0be9777ffb5abbe08aa182",
@@ -196,7 +196,7 @@
     "catalog/profiles/m-vave-fm-1.json": "05468e132a9f727a6bb98776292ef3993015f8fedba05d31087d9cf128029733",
     "catalog/profiles/myenergi-zappi-v2-1.json": "aeaad8a1cab5a801c3390ae690e8fdbb148468161083730420cbe704ee803fbe",
     "catalog/profiles/sennheiser-momentum-4-wireless.json": "b34a4a5371fd44bdbbc9a05cf121bf1da43b1ebd6eb3e6f2b9101ee560b775d4",
-    "catalog/index.json": "7effc54b2a43688349009b7939fb09491608dbaa0efcc21709e5d258ab89a56a"
+    "catalog/index.json": "b4a9564d90a41bb28bd5a28a409035ebac57397a90f96692924bfa09cd8b1e4d"
   },
   "signature": null,
   "signature_status": "not-signed-yet"
