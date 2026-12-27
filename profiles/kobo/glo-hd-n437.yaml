@@ -1,0 +1,24 @@
+schema_version: 1
+id: kobo-glo-hd-n437
+profile_version: 1
+origin: community
+status: verified
+updated: '2026-12-27'
+device:
+  vendor: Kobo
+  model: Glo HD
+  aliases:
+  - Kobo Glo HD
+  - Glo HD N437
+  - Kobo Glo HD N437
+  - N437
+  category: Other
+firmware:
+  strategy: json_download_url
+  source:
+    type: json
+    url: https://kfw.api.pgaskin.net/api.kobobooks.com/1.0/UpgradeCheck/Device/00000000-0000-0000-0000-000000000371/kobo/4.38.23038/N0
+  extraction:
+    json_download_url:
+      url_key: UpgradeURL
+      url_pattern: https://ereaderfiles\.kobo\.com/firmwares/kobo6/[A-Za-z0-9_-]+/kobo-update-(\d+(?:\.\d+){1,4})\.zip
