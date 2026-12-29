@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": 26,
+  "catalog_version": 27,
   "generated": "2026-12-29",
   "files": {
     "catalog/profiles/apsystems-ecu-r-216000088925.json": "a83220efd1278afccf1a3ddfb58c454f33e821b6df3c50431b7814476dddeee9",
@@ -113,6 +113,7 @@
     "catalog/profiles/dji-smart-controller.json": "2e619623077854837e3fb7e690119a14913eb3db4a1932e8ad6073d4c63d4653",
     "catalog/profiles/dji-spark.json": "b2d960de312ee93f4e201e872fd7438a68a38cd28acf2a7c64c02f6688e06945",
     "catalog/profiles/fnirsi-2c53t.json": "81de45ef3ba302ce547848c64a537d9766b5e1794ab48af1be9a14b4dfec8fdb",
+    "catalog/profiles/fnirsi-dso-510.json": "de314fdbadb087dbe4b7974471e1f5a67f7de4f48cd30cfe0651ac6076463ecc",
     "catalog/profiles/fnirsi-hs-02b.json": "3aa87d78aa7cc40164aa577d65dc459635f2d851b5843d6d32c1d66671f5f8ce",
     "catalog/profiles/fnirsi-lcr-p1.json": "6c13aac826acb3ec0f2e450e9dec7457696f9087ea098670a829f84e0cb78867",
     "catalog/profiles/fujifilm-x-a1.json": "21b19513701676bc6fe97589382625f3bcb1c47edc9ee8db937f422cf0dba684",
@@ -200,7 +201,7 @@
     "catalog/profiles/m-vave-fm-1.json": "05468e132a9f727a6bb98776292ef3993015f8fedba05d31087d9cf128029733",
     "catalog/profiles/myenergi-zappi-v2-1.json": "aeaad8a1cab5a801c3390ae690e8fdbb148468161083730420cbe704ee803fbe",
     "catalog/profiles/sennheiser-momentum-4-wireless.json": "b34a4a5371fd44bdbbc9a05cf121bf1da43b1ebd6eb3e6f2b9101ee560b775d4",
-    "catalog/index.json": "6ff829430e782b4971e126957a54b1e081e5fd54707089bedca14bcc7d311eb1"
+    "catalog/index.json": "fd3b22e27ccc638b98a8d9e0c72652da232720662970f6d7da4493263472e14f"
   },
   "signature": null,
   "signature_status": "not-signed-yet"

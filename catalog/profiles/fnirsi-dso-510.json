@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "fnirsi-dso-510",
+  "profile_version": 1,
+  "origin": "official",
+  "status": "verified",
+  "updated": "2026-12-29",
+  "device": {
+    "vendor": "FNIRSI",
+    "model": "DSO-510",
+    "aliases": [
+      "FNIRSI DSO-510"
+    ],
+    "category": "Other"
+  },
+  "firmware": {
+    "strategy": "fnirsi_catalog",
+    "source": {
+      "type": "json",
+      "url": "https://fnirsi-product-data-feishu-api.fnirsi001.workers.dev/api/download"
+    },
+    "extraction": {
+      "fnirsi_catalog": {
+        "catalog_model": "DSO-510",
+        "firmware_model": "DSO-510"
+      }
+    }
+  }
+}

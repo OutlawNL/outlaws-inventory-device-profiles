@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": 26,
+  "catalog_version": 27,
   "generated": "2026-12-29",
   "repository": "OutlawNL/outlaws-inventory-device-profiles",
   "profiles": [
@@ -2126,6 +2126,25 @@
       "profile_path": "profiles/fnirsi/2c53t.yaml",
       "profile_url": "https://raw.githubusercontent.com/OutlawNL/outlaws-inventory-device-profiles/main/catalog/profiles/fnirsi-2c53t.json",
       "sha256": "81de45ef3ba302ce547848c64a537d9766b5e1794ab48af1be9a14b4dfec8fdb"
+    },
+    {
+      "schema_version": 1,
+      "id": "fnirsi-dso-510",
+      "profile_version": 1,
+      "origin": "official",
+      "status": "verified",
+      "updated": "2026-12-29",
+      "device": {
+        "vendor": "FNIRSI",
+        "model": "DSO-510",
+        "aliases": [
+          "FNIRSI DSO-510"
+        ],
+        "category": "Other"
+      },
+      "profile_path": "profiles/fnirsi/dso-510.yaml",
+      "profile_url": "https://raw.githubusercontent.com/OutlawNL/outlaws-inventory-device-profiles/main/catalog/profiles/fnirsi-dso-510.json",
+      "sha256": "de314fdbadb087dbe4b7974471e1f5a67f7de4f48cd30cfe0651ac6076463ecc"
     },
     {
       "schema_version": 1,
