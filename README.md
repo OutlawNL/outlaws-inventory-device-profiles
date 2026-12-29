@@ -1,10 +1,12 @@
-# Outlaw's Inventory Device Profiles — catalog v25
+# Outlaw's Inventory Device Profiles — catalog v26
 
 191 external profiles: 106 DJI consumer/hobbyist devices, 78 Fujifilm X-system products, Sennheiser MOMENTUM 4 Wireless, APsystems ECU-R, myenergi zappi V2.1, HiBy R1, M-VAVE FM-1 and two Behringer X-TOUCH controllers. See [coverage and exceptions](COVERAGE.md).
 
 Kobo Clara BW and Glo HD profiles require Outlaw's Inventory v0.18.68 or newer; other profiles retain their existing minimum versions. Publish/synchronize this catalog after upgrading the app. Profiles download on demand only for matched devices.
 
-Build and validate with `python scripts/build_catalog.py --catalog-version 25` (PyYAML and jsonschema required). Runtime JSON and index are generated from YAML; do not edit generated profiles directly.
+Build and validate with `python scripts/build_catalog.py --catalog-version 26` (PyYAML and jsonschema required). Runtime JSON and index are generated from YAML; do not edit generated profiles directly.
+
+Catalog v26 adds FNIRSI HS-02B, LCR-P1 and 2C53T profiles. These require OI v0.18.70 or newer; upgrade the application before synchronizing the catalog. Additional FNIRSI profiles must explicitly identify both the catalog product and the exact firmware model.
 
 Catalog v25 adds the Kobo Glo HD N437, checking the Kobo API for its kobo6 firmware family.
 

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_version": 25,
-  "generated": "2026-12-27",
+  "catalog_version": 26,
+  "generated": "2026-12-29",
   "repository": "OutlawNL/outlaws-inventory-device-profiles",
   "profiles": [
     {
@@ -2107,6 +2107,63 @@
       "profile_path": "profiles/dji/spark.yaml",
       "profile_url": "https://raw.githubusercontent.com/OutlawNL/outlaws-inventory-device-profiles/main/catalog/profiles/dji-spark.json",
       "sha256": "b2d960de312ee93f4e201e872fd7438a68a38cd28acf2a7c64c02f6688e06945"
+    },
+    {
+      "schema_version": 1,
+      "id": "fnirsi-2c53t",
+      "profile_version": 1,
+      "origin": "official",
+      "status": "verified",
+      "updated": "2026-12-27",
+      "device": {
+        "vendor": "FNIRSI",
+        "model": "2C53T",
+        "aliases": [
+          "FNIRSI 2C53T"
+        ],
+        "category": "Other"
+      },
+      "profile_path": "profiles/fnirsi/2c53t.yaml",
+      "profile_url": "https://raw.githubusercontent.com/OutlawNL/outlaws-inventory-device-profiles/main/catalog/profiles/fnirsi-2c53t.json",
+      "sha256": "81de45ef3ba302ce547848c64a537d9766b5e1794ab48af1be9a14b4dfec8fdb"
+    },
+    {
+      "schema_version": 1,
+      "id": "fnirsi-hs-02b",
+      "profile_version": 1,
+      "origin": "official",
+      "status": "verified",
+      "updated": "2026-12-27",
+      "device": {
+        "vendor": "FNIRSI",
+        "model": "HS-02B",
+        "aliases": [
+          "FNIRSI HS-02B"
+        ],
+        "category": "Other"
+      },
+      "profile_path": "profiles/fnirsi/hs-02b.yaml",
+      "profile_url": "https://raw.githubusercontent.com/OutlawNL/outlaws-inventory-device-profiles/main/catalog/profiles/fnirsi-hs-02b.json",
+      "sha256": "3aa87d78aa7cc40164aa577d65dc459635f2d851b5843d6d32c1d66671f5f8ce"
+    },
+    {
+      "schema_version": 1,
+      "id": "fnirsi-lcr-p1",
+      "profile_version": 1,
+      "origin": "official",
+      "status": "verified",
+      "updated": "2026-12-27",
+      "device": {
+        "vendor": "FNIRSI",
+        "model": "LCR-P1",
+        "aliases": [
+          "FNIRSI LCR-P1"
+        ],
+        "category": "Other"
+      },
+      "profile_path": "profiles/fnirsi/lcr-p1.yaml",
+      "profile_url": "https://raw.githubusercontent.com/OutlawNL/outlaws-inventory-device-profiles/main/catalog/profiles/fnirsi-lcr-p1.json",
+      "sha256": "6c13aac826acb3ec0f2e450e9dec7457696f9087ea098670a829f84e0cb78867"
     },
     {
       "schema_version": 1,

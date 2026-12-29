@@ -1,0 +1,21 @@
+schema_version: 1
+id: fnirsi-2c53t
+profile_version: 1
+origin: official
+status: verified
+updated: '2026-12-27'
+device:
+  vendor: FNIRSI
+  model: 2C53T
+  aliases:
+  - FNIRSI 2C53T
+  category: Other
+firmware:
+  strategy: fnirsi_catalog
+  source:
+    type: json
+    url: https://fnirsi-product-data-feishu-api.fnirsi001.workers.dev/api/download
+  extraction:
+    fnirsi_catalog:
+      catalog_model: 2C53T
+      firmware_model: 2C53T

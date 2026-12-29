@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "fnirsi-hs-02b",
+  "profile_version": 1,
+  "origin": "official",
+  "status": "verified",
+  "updated": "2026-12-27",
+  "device": {
+    "vendor": "FNIRSI",
+    "model": "HS-02B",
+    "aliases": [
+      "FNIRSI HS-02B"
+    ],
+    "category": "Other"
+  },
+  "firmware": {
+    "strategy": "fnirsi_catalog",
+    "source": {
+      "type": "json",
+      "url": "https://fnirsi-product-data-feishu-api.fnirsi001.workers.dev/api/download"
+    },
+    "extraction": {
+      "fnirsi_catalog": {
+        "catalog_model": "HS-02",
+        "firmware_model": "HS-02B"
+      }
+    }
+  }
+}
