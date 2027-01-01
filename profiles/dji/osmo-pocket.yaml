@@ -1,9 +1,9 @@
 schema_version: 1
 id: dji-osmo-pocket
-profile_version: 1
+profile_version: 2
 origin: official
 status: verified
-updated: '2026-09-12'
+updated: '2027-01-01'
 device:
   vendor: DJI
   model: Osmo Pocket
@@ -32,6 +32,8 @@ firmware:
         [0-9]+MB\))?'
       group: 1
       max_lines: 12
+    version_comparison:
+      normalization: dji_four_component
     release_date:
       labels:
       - 'Date:'

@@ -1,9 +1,9 @@
 schema_version: 1
 id: dji-osmo-action-4
-profile_version: 3
+profile_version: 4
 origin: official
 status: verified
-updated: '2026-09-11'
+updated: '2027-01-01'
 device:
   vendor: DJI
   model: Osmo Action 4
@@ -22,7 +22,7 @@ firmware:
     title_contains:
     - Osmo Action 4  - Release Notes
     url_contains:
-    - DJI_Osmo_Action_4_Release_Notes
+    - osmo action 4
     url_excludes: []
     url_pattern: (?:_|-)en(?:[_.0-9-]|\.pdf)
   extraction:
@@ -32,6 +32,8 @@ firmware:
       pattern: (?:[Vv]\s*)?([0-9]+(?:\.[0-9]+){2,3})
       group: 1
       max_lines: 12
+    version_comparison:
+      normalization: dji_four_component
     release_date:
       labels:
       - 'Date:'

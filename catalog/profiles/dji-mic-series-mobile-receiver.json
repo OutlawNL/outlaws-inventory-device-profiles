@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "id": "dji-mic-series-mobile-receiver",
-  "profile_version": 1,
+  "profile_version": 2,
   "origin": "official",
   "status": "verified",
-  "updated": "2026-09-12",
+  "updated": "2027-01-01",
   "device": {
     "vendor": "DJI",
     "model": "Mic Series Mobile Receiver",
@@ -40,6 +40,9 @@
         "group": 1,
         "max_lines": 12,
         "header_pattern": "^Firmware ([Vv][0-9.]+)$"
+      },
+      "version_comparison": {
+        "normalization": "dji_four_component"
       },
       "release_date": {
         "labels": [
