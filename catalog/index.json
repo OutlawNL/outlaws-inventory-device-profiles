@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_version": 27,
-  "generated": "2026-12-29",
+  "catalog_version": 28,
+  "generated": "2027-01-01",
   "repository": "OutlawNL/outlaws-inventory-device-profiles",
   "profiles": [
     {
@@ -910,10 +910,10 @@
     {
       "schema_version": 1,
       "id": "dji-neo-2",
-      "profile_version": 4,
+      "profile_version": 5,
       "origin": "official",
       "status": "verified",
-      "updated": "2026-09-11",
+      "updated": "2027-01-01",
       "device": {
         "vendor": "DJI",
         "model": "Neo 2",
@@ -924,7 +924,7 @@
       },
       "profile_path": "profiles/dji/neo-2.yaml",
       "profile_url": "https://raw.githubusercontent.com/OutlawNL/outlaws-inventory-device-profiles/main/catalog/profiles/dji-neo-2.json",
-      "sha256": "a8ab1eca36354ada213edb6a7d3962e26cef44a115d481e6f2419e881b398799"
+      "sha256": "afa5438aaebdec8683e3d394b32dfc61ba687dc6beb68868bf2abfd73e953404"
     },
     {
       "schema_version": 1,

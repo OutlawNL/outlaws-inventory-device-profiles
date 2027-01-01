@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "catalog_version": 27,
-  "generated": "2026-12-29",
+  "catalog_version": 28,
+  "generated": "2027-01-01",
   "files": {
     "catalog/profiles/apsystems-ecu-r-216000088925.json": "a83220efd1278afccf1a3ddfb58c454f33e821b6df3c50431b7814476dddeee9",
     "catalog/profiles/behringer-x-touch-one.json": "3bb57bbe6de9d8382db58dff8364e03ddb767c2cf3cf9ee941259255c758ee15",
@@ -50,7 +50,7 @@
     "catalog/profiles/dji-mini-4k.json": "95bc12b3e649ce3e1f77cf7505b6e2d16a15e5914a04f91f238dde4f70684aa4",
     "catalog/profiles/dji-mini-5-pro.json": "59d4c20d6e1c009967ebd9296adf6a1de64f896f7049f0ce0d43c0e23f23b764",
     "catalog/profiles/dji-mini-se.json": "58aa4b4c09f92d25bcdac3f6bba2d508e768db70a8a3547112b801c13808dd97",
-    "catalog/profiles/dji-neo-2.json": "a8ab1eca36354ada213edb6a7d3962e26cef44a115d481e6f2419e881b398799",
+    "catalog/profiles/dji-neo-2.json": "afa5438aaebdec8683e3d394b32dfc61ba687dc6beb68868bf2abfd73e953404",
     "catalog/profiles/dji-neo.json": "a378cd679437fffced70ad1078982ff4c6c01406b4a1e937f4bfb949e152d207",
     "catalog/profiles/dji-o3-air-unit.json": "efb4213c155a909ca11036b63e09f90a05e16f41be58f9df8273cb26205503fb",
     "catalog/profiles/dji-o4-air-unit-pro.json": "0ffcbc2e94441dc3e3dd4b9cd8417d5fae8b5733758c53f0f178bfcf15020b8e",
@@ -201,7 +201,7 @@
     "catalog/profiles/m-vave-fm-1.json": "05468e132a9f727a6bb98776292ef3993015f8fedba05d31087d9cf128029733",
     "catalog/profiles/myenergi-zappi-v2-1.json": "aeaad8a1cab5a801c3390ae690e8fdbb148468161083730420cbe704ee803fbe",
     "catalog/profiles/sennheiser-momentum-4-wireless.json": "b34a4a5371fd44bdbbc9a05cf121bf1da43b1ebd6eb3e6f2b9101ee560b775d4",
-    "catalog/index.json": "fd3b22e27ccc638b98a8d9e0c72652da232720662970f6d7da4493263472e14f"
+    "catalog/index.json": "7a7a0cec10b0c8d5e12da212eb937b2320eb81293f2d88aa4be9bce8a36a00f1"
   },
   "signature": null,
   "signature_status": "not-signed-yet"
